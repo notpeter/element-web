@@ -447,7 +447,6 @@ export const KEYBOARD_SHORTCUTS: IKeyboardShortcuts = {
     [KeyBindingAction.UploadFile]: {
         default: {
             ctrlOrCmdKey: true,
-            shiftKey: true,
             key: Key.U,
         },
         displayName: _td("keyboard|upload_file"),
